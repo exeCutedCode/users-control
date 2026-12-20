@@ -1,6 +1,6 @@
 {
   "name": "Database Control",
-  "short_name": "DB Control",
+  "short_name": "Дія Control",
   "description": "Device management panel",
   "start_url": "./index.html",
   "scope": "./",
