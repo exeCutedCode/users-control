@@ -1,0 +1,285 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    min-height: 100vh;
+    background: #101218;
+    color: #e8eaf0;
+    font-family: Arial, sans-serif;
+}
+
+/* LOGIN PAGE */
+
+.login-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 400px;
+    padding: 35px;
+    background: #191d27;
+    border: 1px solid #303747;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.login-icon {
+    font-size: 35px;
+    color: #477cf5;
+    margin-bottom: 15px;
+}
+
+.login-container h1 {
+    margin: 0 0 10px;
+    font-size: 25px;
+}
+
+.login-container p {
+    color: #929bad;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 14px;
+    background: #101218;
+    color: white;
+    border: 1px solid #3b4354;
+    border-radius: 8px;
+    outline: none;
+}
+
+.login-container input:focus {
+    border-color: #477cf5;
+}
+
+.login-footer {
+    margin-top: 30px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #606b7e;
+}
+
+#loginMessage {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #ff858e;
+}
+
+
+/* GENERAL BUTTONS */
+
+button {
+    padding: 11px 15px;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    filter: brightness(1.15);
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.primary-button {
+    width: 100%;
+    margin-top: 15px;
+    background: #477cf5;
+    color: white;
+}
+
+.secondary-button {
+    background: #353e50;
+    color: white;
+}
+
+.logout-button {
+    background: #54272e;
+    color: #ff858e;
+}
+
+.allow-button {
+    background: #194c37;
+    color: #69e3a5;
+    width: 110px;
+    margin-top: 2px;
+    mmargin-bottom: 2px;
+}
+
+.deny-button {
+    background: #54272e;
+    color: #ff858e;
+    width: 110px;
+    margin-top: 2px;
+    margin-bottom: 2px;
+}
+
+
+/* DASHBOARD */
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.dashboard-header h1 {
+    margin: 0 0 8px;
+}
+
+.dashboard-header p {
+    margin: 0;
+    color: #929bad;
+}
+
+.header-buttons {
+    display: flex;
+    gap: 5px;
+}
+
+.panel {
+    padding: 22px;
+    background: #191d27;
+    border: 1px solid #303747;
+    border-radius: 12px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.section-header h2 {
+    margin: 0;
+    font-size: 19px;
+}
+
+#deviceCount {
+    color: #929bad;
+    font-size: 13px;
+}
+
+#message {
+    margin: 15px 0;
+    color: #929bad;
+    font-size: 13px;
+}
+
+
+/* TABLE */
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 800px;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 14px;
+    text-align: center;
+    border-bottom: 1px solid #303747;
+    font-size: 13px;
+}
+
+th {
+    color: #929bad;
+    font-weight: normal;
+}
+
+td {
+    color: #e8eaf0;
+    text-align: center;
+}
+
+.status {
+    display: inline-block;
+    padding: 6px 9px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.pending {
+    background: #554722;
+    color: #ffd66b;
+}
+
+.approved {
+    background: #194c37;
+    color: #69e3a5;
+}
+
+.rejected {
+    background: #54272e;
+    color: #ff858e;
+}
+
+.dashboard-footer {
+    margin-top: 25px;
+    text-align: center;
+    color: #50596b;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .login-container {
+        padding: 25px;
+    }
+
+    .dashboard-header {
+        align-items: flex-start;
+    }
+
+    .header-buttons {
+        width: 100%;
+    }
+
+    .header-buttons button {
+        flex: 1;
+    }
+
+    .panel {
+        padding: 14px;
+    }
+
+}

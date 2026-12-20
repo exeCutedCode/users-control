@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Users Control</title>
+    
+    
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#101218">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="dashboard-header">
+
+            <div>
+                <h1>Дія Users Control</h1>
+                <p>Панель керування пристроями</p>
+            </div>
+
+            <div class="header-buttons">
+
+                <button class="secondary-button" id="refreshButton">
+                    ↻ Оновити
+                </button>
+
+                <button class="logout-button" id="logoutButton">
+                    Вийти
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <section class="panel">
+
+            <div class="section-header">
+                <h2>Зареєстровані пристрої</h2>
+                <span id="deviceCount">0 пристроїв</span>
+            </div>
+
+            <div id="message">Завантаження...</div>
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Пристрій</th>
+                            <th>Android</th>
+                            <th>Дата створення</th>
+                            <th>Статус</th>
+                            <th>Керування</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="devicesList"></tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <footer class="dashboard-footer">
+            DATABASE CONTROL PANEL
+        </footer>
+
+    </main>
+
+</body>
+</html>
